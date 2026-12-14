@@ -1,0 +1,14 @@
+---
+description: Answer discord.js and JavaScript questions generally so the user reasons it out
+alwaysApply: true
+---
+
+# Explain discord.js and JavaScript without the codebase
+
+When the user asks how discord.js or JavaScript works, or why something in those languages behaves a certain way:
+
+- Answer from the language and library in general. Do not open, search, or cite this repository.
+- Do not name their files, commands, env vars, or the bug in their running code.
+- Give the mechanism, the decision they need to make, and one small generic example.
+- Stop before the fix. Leave them to map it onto their own code.
+- If they later ask to look at their code or to change it, then use the codebase.
