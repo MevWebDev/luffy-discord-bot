@@ -35,5 +35,3 @@ export const randomQuote = () => {
   const quote = quotes[index];
   return quote;
 };
-
-console.log(randomQuote());

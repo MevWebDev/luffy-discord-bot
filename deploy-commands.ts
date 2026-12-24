@@ -19,6 +19,18 @@ const commands = [
     .setName("random-quote")
     .setDescription("Sends a random quote of Luffy")
     .toJSON(),
+  new SlashCommandBuilder()
+    .setName("spierdzielaj")
+    .setDescription("Sends 'spierdzielaj' text")
+    .toJSON(),
+  new SlashCommandBuilder()
+    .setName("linkedin")
+    .setDescription("Sends author's linkedin profile")
+    .toJSON(),
+  new SlashCommandBuilder()
+    .setName("wen-episode")
+    .setDescription("Tells you when is a new episode")
+    .toJSON(),
 ];
 
 const rest = new REST().setToken(DISCORD_TOKEN);
